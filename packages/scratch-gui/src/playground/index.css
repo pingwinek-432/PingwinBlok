@@ -206,3 +206,74 @@ html[data-pingwin-theme="neon"] [class*="costume-list"],
 html[data-pingwin-theme="neon"] [class*="sound-list"] {
     background-color: #0c1530 !important;
 }
+
+
+/* Fix the actual Scratch asset-library modal: its own card and header CSS
+   used hard-coded white and purple colors, independent of the editor theme. */
+html[data-pingwin-theme="dark"] [class*="modal_header"],
+html[data-pingwin-theme="dark"] [class*="modal_header-item"],
+html[data-pingwin-theme="dark"] [class*="modal_header-item-title"],
+html[data-pingwin-theme="dark"] [class*="modal_header-item-filter"],
+html[data-pingwin-theme="dark"] [class*="modal_header-item-close"] {
+    background: #18243a !important;
+    color: #edf2ff !important;
+    border-color: #3a4b68 !important;
+}
+html[data-pingwin-theme="dark"] [class*="library-item_library-item"] {
+    background: #22314b !important;
+    color: #edf2ff !important;
+    border-color: #52627d !important;
+}
+html[data-pingwin-theme="dark"] [class*="library-item_library-item"]:hover {
+    background: #2b3d5b !important;
+    border-color: #8b75ff !important;
+}
+html[data-pingwin-theme="dark"] [class*="modal_header"] button,
+html[data-pingwin-theme="dark"] [class*="modal_header"] a {
+    color: #edf2ff !important;
+}
+html[data-pingwin-theme="dark"] [class*="library_filter-bar"] {
+    background: #18243a !important;
+}
+html[data-pingwin-theme="dark"] [class*="library_filter-input"] input {
+    background: #101a2d !important;
+    color: #edf2ff !important;
+    border-color: #52627d !important;
+}
+
+html[data-pingwin-theme="neon"] [class*="modal_header"],
+html[data-pingwin-theme="neon"] [class*="modal_header-item"],
+html[data-pingwin-theme="neon"] [class*="modal_header-item-title"],
+html[data-pingwin-theme="neon"] [class*="modal_header-item-filter"],
+html[data-pingwin-theme="neon"] [class*="modal_header-item-close"] {
+    background: #101b3b !important;
+    color: #f3f7ff !important;
+    border-color: #00d9ff !important;
+    box-shadow: inset 0 -1px 0 #00d9ff55;
+}
+html[data-pingwin-theme="neon"] [class*="library-item_library-item"] {
+    background: #111d3b !important;
+    color: #f3f7ff !important;
+    border-color: #00cfff !important;
+    box-shadow: 0 0 8px #00cfff33;
+}
+html[data-pingwin-theme="neon"] [class*="library-item_library-item"]:hover {
+    background: #192b52 !important;
+    border-color: #ff35d3 !important;
+    box-shadow: 0 0 12px #00d9ff88, 0 0 5px #ff35d366;
+}
+html[data-pingwin-theme="neon"] [class*="modal_header"] button,
+html[data-pingwin-theme="neon"] [class*="modal_header"] a {
+    color: #f3f7ff !important;
+}
+html[data-pingwin-theme="neon"] [class*="library_filter-bar"] {
+    background: #101b3b !important;
+}
+html[data-pingwin-theme="neon"] [class*="library_filter-input"] input {
+    background: #080f24 !important;
+    color: #ffffff !important;
+    border-color: #00d9ff !important;
+}
+html[data-pingwin-theme="neon"] [class*="library_filter-bar"] [class*="tag-button"] {
+    color: #f3f7ff !important;
+}

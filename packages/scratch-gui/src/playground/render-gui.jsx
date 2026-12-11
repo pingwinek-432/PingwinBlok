@@ -4,7 +4,6 @@ import {compose} from 'redux';
 
 import AppStateHOC from '../lib/app-state-hoc.jsx';
 import GUI from '../containers/gui.jsx';
-import PingwinSnake from '../containers/pingwin-snake.jsx';
 import HashParserHOC from '../lib/hash-parser-hoc.jsx';
 import log from '../lib/log.js';
 import {PLATFORM} from '../lib/platform.js';
@@ -87,7 +86,6 @@ export default appTarget => {
                     onClickLogo={onClickLogo}
                 />
             )}
-            <PingwinSnake />
         </React.Fragment>
     );
 };

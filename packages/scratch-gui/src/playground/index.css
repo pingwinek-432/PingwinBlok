@@ -174,3 +174,35 @@ html[data-pingwin-theme="neon"] [class*="costume-list"],
 html[data-pingwin-theme="neon"] [class*="sound-list"] {
     color: #f3f7ff !important;
 }
+
+
+html[data-pingwin-theme="dark"] [class*="new-buttons"]::before {
+    background: linear-gradient(rgba(24,36,58,0), rgba(24,36,58,1)) !important;
+}
+html[data-pingwin-theme="neon"] [class*="new-buttons"]::before {
+    background: linear-gradient(rgba(12,21,48,0), rgba(12,21,48,1)) !important;
+}
+html[data-pingwin-theme="dark"] [role="tab"],
+html[data-pingwin-theme="dark"] [role="tabpanel"] {
+    background-color: #18243a !important;
+    color: #edf2ff !important;
+    border-color: #3a4b68 !important;
+}
+html[data-pingwin-theme="neon"] [role="tab"],
+html[data-pingwin-theme="neon"] [role="tabpanel"] {
+    background-color: #0c1530 !important;
+    color: #f3f7ff !important;
+    border-color: #00cfff !important;
+}
+html[data-pingwin-theme="dark"] [class*="selector_list-area"],
+html[data-pingwin-theme="dark"] [class*="sprite-list"],
+html[data-pingwin-theme="dark"] [class*="costume-list"],
+html[data-pingwin-theme="dark"] [class*="sound-list"] {
+    background-color: #18243a !important;
+}
+html[data-pingwin-theme="neon"] [class*="selector_list-area"],
+html[data-pingwin-theme="neon"] [class*="sprite-list"],
+html[data-pingwin-theme="neon"] [class*="costume-list"],
+html[data-pingwin-theme="neon"] [class*="sound-list"] {
+    background-color: #0c1530 !important;
+}

@@ -1,7 +1,8 @@
  .widget {
-    position: fixed;
-    right: 18px;
-    bottom: 18px;
+    position: relative;
+    display: flex;
+    align-items: center;
+    height: 100%;
     z-index: 2147483000;
     font-family: Inter, "Segoe UI", Arial, sans-serif;
     color: #17213b;
@@ -10,12 +11,12 @@
     display: flex;
     align-items: center;
     gap: 8px;
-    padding: 10px 15px;
+    padding: 5px 9px;
     border: 2px solid #8cecff;
     border-radius: 999px;
     background: linear-gradient(135deg, #14264a, #3156a8);
     color: #fff;
-    font-size: 14px;
+    font-size: 12px;
     font-weight: 800;
     cursor: pointer;
     box-shadow: 0 5px 22px #172b5680;
@@ -24,7 +25,7 @@
 .panel {
     position: absolute;
     right: 0;
-    bottom: 58px;
+    top: calc(100% + 8px);
     width: 290px;
     padding: 13px;
     border: 1px solid #9aaccd;
@@ -59,6 +60,10 @@
     border-radius: 10px;
 }
 .cell { min-width: 0; border-radius: 2px; }
+.neon { background: #070b18; border-color: #00eaff; box-shadow: 0 0 10px #00eaff99, inset 0 0 16px #a000ff33; }
+.neon .snake-cell { background: #00f5ff; box-shadow: 0 0 7px #00f5ff; }
+.neon .head-cell { background: #ffffff; box-shadow: 0 0 12px #00f5ff, 0 0 20px #a000ff; }
+.neon .food-cell { background: #ff35d3; border-radius: 50%; box-shadow: 0 0 9px #ff35d3; }
 .nokia { background: #c7d6a1; border-color: #435b34; }
 .nokia .snake-cell { background: #344b2d; }
 .nokia .head-cell { background: #1d3219; }
@@ -72,6 +77,5 @@
 .status { margin: 5px 0; color: #d44b42; text-align: center; font-weight: 800; }
 .actions button:last-child { border-color: #536dff; background: #536dff; color: #fff; }
 @media (max-width: 480px) {
-    .widget { right: 8px; bottom: 8px; }
     .panel { width: min(290px, calc(100vw - 16px)); }
 }

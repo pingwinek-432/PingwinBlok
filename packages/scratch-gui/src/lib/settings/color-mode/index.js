@@ -30,7 +30,7 @@ const messages = defineMessages({
     },
     [DARK_MODE]: {
         id: 'gui.theme.dark',
-        defaultMessage: 'Dark',
+        defaultMessage: 'Ciemny',
         description: 'label for dark mode'
     },
     [NEON_MODE]: {
@@ -40,7 +40,7 @@ const messages = defineMessages({
     },
     [HIGH_CONTRAST_MODE]: {
         id: 'gui.theme.highContrast',
-        defaultMessage: 'High Contrast',
+        defaultMessage: 'Wysoki kontrast',
         description: 'label for high contrast mode'
     }
 });

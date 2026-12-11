@@ -277,3 +277,46 @@ html[data-pingwin-theme="neon"] [class*="library_filter-input"] input {
 html[data-pingwin-theme="neon"] [class*="library_filter-bar"] [class*="tag-button"] {
     color: #f3f7ff !important;
 }
+
+
+/* Make category outlines clearly visible in asset libraries. */
+html[data-pingwin-theme="dark"] [class*="tag-button_tag-button"] {
+    border: 1px solid #7185a6 !important;
+    color: #f3f6ff !important;
+}
+html[data-pingwin-theme="dark"] [class*="tag-button_tag-button"].active {
+    border: 2px solid #a99aff !important;
+    background: #39496a !important;
+}
+html[data-pingwin-theme="dark"] [class*="filter_filter"] {
+    border: 1px solid #7185a6 !important;
+    background: #101a2d !important;
+}
+html[data-pingwin-theme="dark"] [class*="library-item_library-item"] {
+    border: 2px solid #7185a6 !important;
+}
+html[data-pingwin-theme="dark"] [class*="modal_header"] {
+    border-bottom: 2px solid #7185a6 !important;
+}
+
+html[data-pingwin-theme="neon"] [class*="tag-button_tag-button"] {
+    border: 1px solid #00eaff !important;
+    color: #ffffff !important;
+}
+html[data-pingwin-theme="neon"] [class*="tag-button_tag-button"].active {
+    border: 2px solid #ff35d3 !important;
+    background: #29245c !important;
+    box-shadow: 0 0 10px #00eaff99, inset 0 0 8px #ff35d344 !important;
+}
+html[data-pingwin-theme="neon"] [class*="filter_filter"] {
+    border: 1px solid #00eaff !important;
+    background: #080f24 !important;
+    box-shadow: 0 0 7px #00eaff55 !important;
+}
+html[data-pingwin-theme="neon"] [class*="library-item_library-item"] {
+    border: 2px solid #00eaff !important;
+}
+html[data-pingwin-theme="neon"] [class*="modal_header"] {
+    border-bottom: 2px solid #00eaff !important;
+    box-shadow: 0 2px 8px #00eaff44 !important;
+}

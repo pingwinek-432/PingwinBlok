@@ -65,6 +65,7 @@ import profileIcon from './icon--profile.png';
 import remixIcon from './icon--remix.svg';
 import dropdownCaret from './dropdown-caret.svg';
 import debugIcon from '../debug-modal/icons/icon--debug.svg';
+import PingwinSnake from '../../containers/pingwin-snake.jsx';
 
 import scratchLogo from './pingwin-logo.svg';
 import scratchLogoAndroid from './scratch-logo-android.svg';
@@ -508,6 +509,7 @@ class MenuBar extends React.Component {
                                 <FormattedMessage {...ariaMessages.debug} />
                             </span>
                         </button>
+                        <PingwinSnake />
                     </div>
                 </div>
 

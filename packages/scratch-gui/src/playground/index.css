@@ -365,3 +365,29 @@ html[data-pingwin-theme="dark"] button[class*="library-item"] span,
 html[data-pingwin-theme="neon"] button[class*="library-item"] span {
     color: #ffffff !important;
 }
+
+
+/* Final library behavior: no decorative borders around sprite tiles or thumbnails. */
+html[data-pingwin-theme="dark"] [class*="library-item_library-item"],
+html[data-pingwin-theme="neon"] [class*="library-item_library-item"],
+html[data-pingwin-theme="dark"] [class*="library-item_library-item"]:hover,
+html[data-pingwin-theme="neon"] [class*="library-item_library-item"]:hover {
+    border: 0 !important;
+    outline: 0 !important;
+    box-shadow: none !important;
+}
+html[data-pingwin-theme="dark"] [class*="library-item_library-item"] [class*="image-container"],
+html[data-pingwin-theme="neon"] [class*="library-item_library-item"] [class*="image-container"],
+html[data-pingwin-theme="dark"] [class*="library-item_library-item"] [class*="library-item-name"],
+html[data-pingwin-theme="neon"] [class*="library-item_library-item"] [class*="library-item-name"] {
+    border: 0 !important;
+    outline: 0 !important;
+    box-shadow: none !important;
+}
+
+/* Category buttons visibly darken on hover, without adding an outline. */
+html[data-pingwin-theme="dark"] [class*="tag-button_tag-button"]:hover,
+html[data-pingwin-theme="neon"] [class*="tag-button_tag-button"]:hover {
+    filter: brightness(0.82) !important;
+    transition: filter 120ms ease-in-out;
+}

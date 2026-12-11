@@ -25,7 +25,7 @@ class PingwinSnake extends React.Component {
         }
         this.state = {
             open: false,
-            mode: 'google',
+            mode: 'neon',
             snake,
             food: makeFood(snake),
             score: 0,
@@ -178,10 +178,11 @@ class PingwinSnake extends React.Component {
                             <button type="button" className={styles.close} onClick={this.toggleOpen} aria-label="Zamknij">×</button>
                         </header>
                         <div className={styles.modes}>
+                            <button type="button" className={mode === 'neon' ? styles.activeMode : ''} onClick={() => this.setState({mode: 'neon'})}>Neon</button>
                             <button type="button" className={mode === 'nokia' ? styles.activeMode : ''} onClick={() => this.setState({mode: 'nokia'})}>Nokia 3310</button>
                             <button type="button" className={mode === 'google' ? styles.activeMode : ''} onClick={() => this.setState({mode: 'google'})}>Google</button>
                         </div>
-                        <div className={`${styles.board} ${mode === 'nokia' ? styles.nokia : styles.google}`} role="img" aria-label={`Plansza gry. Wynik: ${score}`}>
+                        <div className={`${styles.board} ${mode === 'nokia' ? styles.nokia : (mode === 'neon' ? styles.neon : styles.google)}`} role="img" aria-label={`Plansza gry. Wynik: ${score}`}>
                             {cells}
                         </div>
                         <div className={styles.score}>

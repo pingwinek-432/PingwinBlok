@@ -254,3 +254,45 @@
     border: 1px solid #536985;
     border-radius: 3px;
 }
+
+
+/* PingwinBlok: always-visible borders on library tiles and preview frames.
+   Keep these rules local to this CSS module so they match the classes used by JSX. */
+.library-item {
+    border: 3px solid #a9c7ee !important;
+    outline: 1px solid rgba(220, 235, 255, 0.55) !important;
+    outline-offset: -5px;
+    box-shadow: inset 0 0 0 1px rgba(220, 235, 255, 0.2) !important;
+}
+
+.library-item:hover,
+.library-item:focus-visible {
+    border-color: #00cfff !important;
+    outline: 2px solid #00cfff !important;
+    outline-offset: 1px;
+    box-shadow: 0 0 0 2px rgba(0, 207, 255, 0.25), 0 0 12px rgba(0, 207, 255, 0.25) !important;
+}
+
+.library-item-image-container-wrapper {
+    border: 1px solid #7898c2;
+    border-radius: 3px;
+    box-sizing: border-box;
+}
+
+.library-item-image-container {
+    border: 2px solid #7898c2;
+    border-radius: 3px;
+    box-sizing: border-box;
+}
+
+.library-item-name {
+    border: 1px solid #7898c2;
+    border-radius: 2px;
+    padding: 1px 4px;
+    box-sizing: border-box;
+}
+
+.library-item:hover .library-item-name,
+.library-item:focus-visible .library-item-name {
+    border-color: #00cfff;
+}

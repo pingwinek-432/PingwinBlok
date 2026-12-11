@@ -1,6 +1,6 @@
 import classNames from 'classnames';
 import PropTypes from 'prop-types';
-import React, {useMemo} from 'react';
+import React, {useEffect, useMemo} from 'react';
 import {useIntl, FormattedMessage, defineMessage} from 'react-intl';
 import {connect} from 'react-redux';
 import useMenuNavigation from '../../hooks/use-menu-navigation';
@@ -10,7 +10,7 @@ import MenuBarMenu from './menu-bar-menu.jsx';
 import {MenuSection} from '../menu/menu.jsx';
 import PreferenceMenu from './preference-menu.jsx';
 
-import {DEFAULT_MODE, HIGH_CONTRAST_MODE, colorModeMap} from '../../lib/settings/color-mode/index.js';
+import {DEFAULT_MODE, DARK_MODE, HIGH_CONTRAST_MODE, NEON_MODE, colorModeMap} from '../../lib/settings/color-mode/index.js';
 import {themeMap} from '../../lib/settings/theme/index.js';
 import {persistColorMode} from '../../lib/settings/color-mode/persistence.js';
 import {persistTheme} from '../../lib/settings/theme/persistence.js';
@@ -29,7 +29,7 @@ const settingsMenuAriaMessage = defineMessage({
     description: 'accessibility label for settings menu'
 });
 
-const enabledColorModes = [DEFAULT_MODE, HIGH_CONTRAST_MODE];
+const enabledColorModes = [DEFAULT_MODE, DARK_MODE, NEON_MODE, HIGH_CONTRAST_MODE];
 
 const SettingsMenu = ({
     canChangeLanguage,
@@ -44,6 +44,10 @@ const SettingsMenu = ({
     depth
 }) => {
     const intl = useIntl();
+
+    useEffect(() => {
+        document.documentElement.dataset.pingwinTheme = activeColorMode || DEFAULT_MODE;
+    }, [activeColorMode]);
 
     const enabledColorModesMap = useMemo(() => Object.keys(colorModeMap).reduce((acc, colorMode) => {
         if (enabledColorModes.includes(colorMode)) {

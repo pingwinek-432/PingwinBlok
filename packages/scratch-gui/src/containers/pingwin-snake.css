@@ -1,0 +1,77 @@
+ .widget {
+    position: fixed;
+    right: 18px;
+    bottom: 18px;
+    z-index: 2147483000;
+    font-family: Inter, "Segoe UI", Arial, sans-serif;
+    color: #17213b;
+}
+.launcher {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    padding: 10px 15px;
+    border: 2px solid #8cecff;
+    border-radius: 999px;
+    background: linear-gradient(135deg, #14264a, #3156a8);
+    color: #fff;
+    font-size: 14px;
+    font-weight: 800;
+    cursor: pointer;
+    box-shadow: 0 5px 22px #172b5680;
+}
+.launcher:hover { transform: translateY(-2px); }
+.panel {
+    position: absolute;
+    right: 0;
+    bottom: 58px;
+    width: 290px;
+    padding: 13px;
+    border: 1px solid #9aaccd;
+    border-radius: 18px;
+    background: #f7f9ff;
+    box-shadow: 0 12px 42px #07142c55;
+}
+.header { display: flex; justify-content: space-between; align-items: center; gap: 8px; }
+.header strong { display: block; font-size: 16px; }
+.header small { display: block; margin-top: 3px; color: #66738e; font-size: 11px; }
+.close { border: 0; background: transparent; color: #52617c; font-size: 25px; cursor: pointer; }
+.modes, .actions { display: flex; gap: 7px; margin: 10px 0; }
+.modes button, .actions button {
+    flex: 1;
+    padding: 7px 8px;
+    border: 1px solid #c5cfe2;
+    border-radius: 9px;
+    background: #fff;
+    color: #263656;
+    font-weight: 700;
+    cursor: pointer;
+}
+.modes .active-mode { border-color: #536dff; background: #e8edff; color: #3046bb; }
+.board {
+    display: grid;
+    grid-template-columns: repeat(16, 1fr);
+    gap: 1px;
+    width: 100%;
+    aspect-ratio: 1;
+    padding: 6px;
+    border: 3px solid #263b61;
+    border-radius: 10px;
+}
+.cell { min-width: 0; border-radius: 2px; }
+.nokia { background: #c7d6a1; border-color: #435b34; }
+.nokia .snake-cell { background: #344b2d; }
+.nokia .head-cell { background: #1d3219; }
+.nokia .food-cell { background: #6b842f; border-radius: 50%; }
+.google { background: #eef4ff; border-color: #536dff; }
+.google .snake-cell { background: #29a879; }
+.google .head-cell { background: #087c62; }
+.google .food-cell { background: #ff9f43; border-radius: 50%; }
+.score { display: flex; justify-content: space-between; margin-top: 9px; color: #394966; font-size: 13px; }
+.help { margin: 8px 0; color: #66738e; text-align: center; font-size: 11px; }
+.status { margin: 5px 0; color: #d44b42; text-align: center; font-weight: 800; }
+.actions button:last-child { border-color: #536dff; background: #536dff; color: #fff; }
+@media (max-width: 480px) {
+    .widget { right: 8px; bottom: 8px; }
+    .panel { width: min(290px, calc(100vw - 16px)); }
+}

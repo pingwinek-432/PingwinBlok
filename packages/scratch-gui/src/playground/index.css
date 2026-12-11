@@ -56,3 +56,121 @@ html[data-pingwin-theme="neon"] [class*="tab"] {
     border-color: #00cfff !important;
 }
 
+
+/* PingwinBlok: theme the asset panels, sprite/stage lists and asset tools. */
+html[data-pingwin-theme="dark"] [class*="asset-panel_wrapper"],
+html[data-pingwin-theme="dark"] [class*="asset-panel_detail-area"],
+html[data-pingwin-theme="dark"] [class*="asset-panel_selector"],
+html[data-pingwin-theme="dark"] [class*="selector_wrapper"],
+html[data-pingwin-theme="dark"] [class*="sprite-selector_sprite-selector"],
+html[data-pingwin-theme="dark"] [class*="sprite-info_sprite-info"],
+html[data-pingwin-theme="dark"] [class*="stage-selector_stage-selector"],
+html[data-pingwin-theme="dark"] [class*="stage-selector_header"],
+html[data-pingwin-theme="dark"] [class*="library-scroll-grid"],
+html[data-pingwin-theme="dark"] [class*="library_filter-bar"],
+html[data-pingwin-theme="dark"] [class*="sound-editor"],
+html[data-pingwin-theme="dark"] [class*="costume-editor"],
+html[data-pingwin-theme="dark"] [class*="paint-editor"] {
+    background-color: #18243a !important;
+    color: #edf2ff !important;
+    border-color: #3a4b68 !important;
+}
+html[data-pingwin-theme="dark"] [class*="sprite-info"] input,
+html[data-pingwin-theme="dark"] [class*="sprite-info"] select,
+html[data-pingwin-theme="dark"] [class*="library"] input,
+html[data-pingwin-theme="dark"] [class*="sound-editor"] input,
+html[data-pingwin-theme="dark"] [class*="costume-editor"] input {
+    background-color: #101a2d !important;
+    color: #f3f6ff !important;
+    border-color: #52627d !important;
+}
+html[data-pingwin-theme="dark"] [class*="action-menu_button"],
+html[data-pingwin-theme="dark"] [class*="action-menu_more-button"] {
+    background-color: #304568 !important;
+    color: #ffffff !important;
+}
+html[data-pingwin-theme="dark"] [class*="action-menu_more-buttons-outer"] {
+    background-color: #243653 !important;
+}
+html[data-pingwin-theme="dark"] [class*="stage-selector_header-title"],
+html[data-pingwin-theme="dark"] [class*="stage-selector_count"],
+html[data-pingwin-theme="dark"] [class*="stage-selector_label"],
+html[data-pingwin-theme="dark"] [class*="sprite-info_label"],
+html[data-pingwin-theme="dark"] [class*="library-category-title"] {
+    color: #edf2ff !important;
+}
+
+html[data-pingwin-theme="neon"] [class*="asset-panel_wrapper"],
+html[data-pingwin-theme="neon"] [class*="asset-panel_detail-area"],
+html[data-pingwin-theme="neon"] [class*="asset-panel_selector"],
+html[data-pingwin-theme="neon"] [class*="selector_wrapper"],
+html[data-pingwin-theme="neon"] [class*="sprite-selector_sprite-selector"],
+html[data-pingwin-theme="neon"] [class*="sprite-info_sprite-info"],
+html[data-pingwin-theme="neon"] [class*="stage-selector_stage-selector"],
+html[data-pingwin-theme="neon"] [class*="stage-selector_header"],
+html[data-pingwin-theme="neon"] [class*="library-scroll-grid"],
+html[data-pingwin-theme="neon"] [class*="library_filter-bar"],
+html[data-pingwin-theme="neon"] [class*="sound-editor"],
+html[data-pingwin-theme="neon"] [class*="costume-editor"],
+html[data-pingwin-theme="neon"] [class*="paint-editor"] {
+    background-color: #0c1530 !important;
+    color: #f3f7ff !important;
+    border-color: #00cfff !important;
+    box-shadow: inset 0 0 0 1px #00cfff22;
+}
+html[data-pingwin-theme="neon"] [class*="sprite-info"] input,
+html[data-pingwin-theme="neon"] [class*="sprite-info"] select,
+html[data-pingwin-theme="neon"] [class*="library"] input,
+html[data-pingwin-theme="neon"] [class*="sound-editor"] input,
+html[data-pingwin-theme="neon"] [class*="costume-editor"] input {
+    background-color: #080f24 !important;
+    color: #ffffff !important;
+    border-color: #8b5cff !important;
+}
+html[data-pingwin-theme="neon"] [class*="action-menu_button"],
+html[data-pingwin-theme="neon"] [class*="action-menu_more-button"] {
+    background: linear-gradient(135deg, #173b67, #4a2678) !important;
+    color: #ffffff !important;
+    border: 1px solid #00eaff !important;
+    box-shadow: 0 0 9px #00d9ff55;
+}
+html[data-pingwin-theme="neon"] [class*="action-menu_more-buttons-outer"] {
+    background-color: #101b3b !important;
+    border: 1px solid #00cfff !important;
+}
+html[data-pingwin-theme="neon"] [class*="stage-selector_header-title"],
+html[data-pingwin-theme="neon"] [class*="stage-selector_count"],
+html[data-pingwin-theme="neon"] [class*="stage-selector_label"],
+html[data-pingwin-theme="neon"] [class*="sprite-info_label"],
+html[data-pingwin-theme="neon"] [class*="library-category-title"] {
+    color: #f4f8ff !important;
+    text-shadow: 0 0 7px #00cfff66;
+}
+html[data-pingwin-theme="neon"] [class*="sprite-selector_add-button"],
+html[data-pingwin-theme="neon"] [class*="stage-selector_add-button"] {
+    filter: drop-shadow(0 0 7px #00eaffaa);
+}
+
+/* Shared asset-library cards and tabs in both dark themes. */
+html[data-pingwin-theme="dark"] [class*="library-item"],
+html[data-pingwin-theme="dark"] [class*="library-item"] [class*="library-item"],
+html[data-pingwin-theme="dark"] [class*="tab"] {
+    border-color: #3a4b68 !important;
+}
+html[data-pingwin-theme="neon"] [class*="library-item"],
+html[data-pingwin-theme="neon"] [class*="library-item"] [class*="library-item"],
+html[data-pingwin-theme="neon"] [class*="tab"] {
+    border-color: #00cfff !important;
+}
+html[data-pingwin-theme="dark"] [class*="sprite-list"],
+html[data-pingwin-theme="dark"] [class*="stage-selector"],
+html[data-pingwin-theme="dark"] [class*="costume-list"],
+html[data-pingwin-theme="dark"] [class*="sound-list"] {
+    color: #edf2ff !important;
+}
+html[data-pingwin-theme="neon"] [class*="sprite-list"],
+html[data-pingwin-theme="neon"] [class*="stage-selector"],
+html[data-pingwin-theme="neon"] [class*="costume-list"],
+html[data-pingwin-theme="neon"] [class*="sound-list"] {
+    color: #f3f7ff !important;
+}

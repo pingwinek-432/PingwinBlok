@@ -13,3 +13,46 @@ body,
 
 /* @todo: move globally? Safe / side FX, for blocks particularly? */
 * { box-sizing: border-box; }
+
+/* PingwinBlok appearance modes */
+html[data-pingwin-theme="dark"] body {
+    background: #101525;
+    color: #edf2ff;
+    color-scheme: dark;
+}
+html[data-pingwin-theme="dark"] [class*="menu-bar"] {
+    background-color: #182440 !important;
+    color: #f4f7ff !important;
+}
+html[data-pingwin-theme="dark"] [class*="page-wrapper"],
+html[data-pingwin-theme="dark"] [class*="body-wrapper"],
+html[data-pingwin-theme="dark"] [class*="editor-wrapper"],
+html[data-pingwin-theme="dark"] [class*="stage-and-target-wrapper"],
+html[data-pingwin-theme="dark"] [class*="target-wrapper"],
+html[data-pingwin-theme="dark"] [class*="blocks-wrapper"] {
+    background-color: #111a2e !important;
+    color: #edf2ff !important;
+}
+html[data-pingwin-theme="neon"] body {
+    background: #080d1d;
+    color: #f3f6ff;
+    color-scheme: dark;
+}
+html[data-pingwin-theme="neon"] [class*="menu-bar"] {
+    background: linear-gradient(90deg, #101b3b, #24205a) !important;
+    color: #f5fbff !important;
+    box-shadow: 0 2px 18px #00d9ff55;
+}
+html[data-pingwin-theme="neon"] [class*="page-wrapper"],
+html[data-pingwin-theme="neon"] [class*="body-wrapper"],
+html[data-pingwin-theme="neon"] [class*="editor-wrapper"],
+html[data-pingwin-theme="neon"] [class*="stage-and-target-wrapper"],
+html[data-pingwin-theme="neon"] [class*="target-wrapper"],
+html[data-pingwin-theme="neon"] [class*="blocks-wrapper"] {
+    background-color: #0c142b !important;
+    color: #f3f6ff !important;
+}
+html[data-pingwin-theme="neon"] [class*="tab"] {
+    border-color: #00cfff !important;
+}
+

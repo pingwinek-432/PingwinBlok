@@ -88,3 +88,17 @@
 .membership-tag {
     background-color: $membership-blue;
 }
+
+
+:global([data-color-mode="dark"]) .library-scroll-grid {
+    background: #252b3b;
+}
+
+:global([data-color-mode="neon"]) .library-scroll-grid {
+    background: #171c2d;
+}
+
+:global([data-color-mode="dark"]) .library-category-title,
+:global([data-color-mode="neon"]) .library-category-title {
+    color: #edf1ff;
+}

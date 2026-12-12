@@ -236,3 +236,30 @@
         margin-right: 0;
     }
 }
+
+
+:global([data-color-mode="dark"]) .menu-bar {
+    background-color: #252b3b;
+    color: #edf1ff;
+}
+
+:global([data-color-mode="neon"]) .menu-bar {
+    background-color: #171c2d;
+    color: #f5f7ff;
+    box-shadow: 0 2px 12px rgba(0, 217, 255, 0.18);
+}
+
+:global([data-color-mode="dark"]) .menu-bar-item,
+:global([data-color-mode="neon"]) .menu-bar-item {
+    color: #edf1ff;
+}
+
+:global([data-color-mode="dark"]) .menu-bar-item.active,
+:global([data-color-mode="dark"]) .menu-bar-item.hoverable:hover {
+    background-color: #3a4358;
+}
+
+:global([data-color-mode="neon"]) .menu-bar-item.active,
+:global([data-color-mode="neon"]) .menu-bar-item.hoverable:hover {
+    background-color: rgba(0, 217, 255, 0.16);
+}

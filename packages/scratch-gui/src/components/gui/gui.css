@@ -321,3 +321,16 @@ body .alerts-container {
 :global([data-color-mode="neon"]) .stage-and-target-wrapper {
     color: #edf1ff;
 }
+
+
+:global([data-color-mode="dark"]) .body-wrapper input,
+:global([data-color-mode="dark"]) .body-wrapper select,
+:global([data-color-mode="dark"]) .body-wrapper textarea {
+    color-scheme: dark;
+}
+
+:global([data-color-mode="neon"]) .body-wrapper input,
+:global([data-color-mode="neon"]) .body-wrapper select,
+:global([data-color-mode="neon"]) .body-wrapper textarea {
+    color-scheme: dark;
+}

@@ -168,3 +168,23 @@ $sides: 20rem;
 [dir="rtl"] .help-button {
     padding-left: 0;
 }
+
+
+:global([data-color-mode="dark"]) .modal-content.full-screen {
+    background-color: #252b3b;
+    color: #edf1ff;
+}
+
+:global([data-color-mode="dark"]) .header {
+    background-color: #343d52;
+}
+
+:global([data-color-mode="neon"]) .modal-content.full-screen {
+    background-color: #171c2d;
+    color: #f5f7ff;
+    border-color: rgba(0, 217, 255, 0.28);
+}
+
+:global([data-color-mode="neon"]) .header {
+    background-color: #07506a;
+}

@@ -221,20 +221,3 @@
 
 
 
-
-/* PingwinBlok: keep sprite cards clean, without extra frames. */
-.library-item,
-.library-item:hover,
-.library-item:focus-visible {
-    border: 0 !important;
-    outline: 0 !important;
-    box-shadow: none !important;
-}
-
-.library-item-image-container-wrapper,
-.library-item-image-container,
-.library-item-name {
-    border: 0 !important;
-    outline: 0 !important;
-    box-shadow: none !important;
-}

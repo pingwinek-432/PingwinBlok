@@ -279,3 +279,45 @@ body .alerts-container {
 :global(.ReactModal__Body--open) {
     overflow: hidden;
 }
+
+
+/* PingwinBlok color modes: editor shell and workspace panels */
+:global([data-color-mode="dark"]) .body-wrapper,
+:global([data-color-mode="neon"]) .body-wrapper {
+    background-color: #171b28;
+    color: #edf1ff;
+}
+
+:global([data-color-mode="neon"]) .body-wrapper {
+    background-color: #10131f;
+}
+
+:global([data-color-mode="dark"]) .tab,
+:global([data-color-mode="neon"]) .tab {
+    background-color: #252b3b;
+    color: #dce2f5;
+    border-color: #41495d;
+}
+
+:global([data-color-mode="dark"]) .tab:hover,
+:global([data-color-mode="neon"]) .tab:hover {
+    background-color: #343d52;
+}
+
+:global([data-color-mode="dark"]) .tab.is-selected {
+    background-color: #30394c;
+    color: #8fc7ff;
+    border-color: #59677f;
+}
+
+:global([data-color-mode="neon"]) .tab.is-selected {
+    background-color: #20283d;
+    color: #00e5ff;
+    border-color: #00bcd4;
+    box-shadow: inset 0 -3px 0 #00d9ff;
+}
+
+:global([data-color-mode="dark"]) .stage-and-target-wrapper,
+:global([data-color-mode="neon"]) .stage-and-target-wrapper {
+    color: #edf1ff;
+}

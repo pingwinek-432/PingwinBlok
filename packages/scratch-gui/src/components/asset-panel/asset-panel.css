@@ -34,3 +34,24 @@
 [dir="rtl"] .detail-area {
     border-right: 1px solid $ui-black-transparent;
 }
+
+
+:global([data-color-mode="dark"]) .wrapper {
+    background: #252b3b;
+    color: #edf1ff;
+    border-color: #41495d;
+}
+
+:global([data-color-mode="dark"]) .detail-area {
+    border-color: #41495d;
+}
+
+:global([data-color-mode="neon"]) .wrapper {
+    background: #171c2d;
+    color: #f5f7ff;
+    border-color: #31516a;
+}
+
+:global([data-color-mode="neon"]) .detail-area {
+    border-color: #31516a;
+}

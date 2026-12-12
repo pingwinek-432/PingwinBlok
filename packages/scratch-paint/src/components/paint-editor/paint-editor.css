@@ -223,3 +223,51 @@ $border-radius: 0.25rem;
 .button-text {
     width: 100%; /* Fixes button text wrapping in Edge */
 }
+
+
+/* PingwinBlok color modes: costume/backdrop paint editor */
+:global([data-color-mode="dark"]) .editor-container {
+    background-color: #252b3b;
+    color: #edf1ff;
+}
+
+:global([data-color-mode="dark"]) .editor-container-top {
+    border-color: #59647a;
+}
+
+:global([data-color-mode="dark"]) .canvas-container {
+    background-color: #171c2a;
+    border-color: #59647a;
+}
+
+:global([data-color-mode="dark"]) .button-group-button {
+    background-color: #30394c;
+    color: #edf1ff;
+    border-color: #59647a;
+}
+
+:global([data-color-mode="neon"]) .editor-container {
+    background-color: #171c2d;
+    color: #f5f7ff;
+}
+
+:global([data-color-mode="neon"]) .editor-container-top {
+    border-color: #31516a;
+}
+
+:global([data-color-mode="neon"]) .canvas-container {
+    background-color: #10131f;
+    border-color: #00aeca;
+    box-shadow: 0 0 0 1px rgba(0, 217, 255, 0.12);
+}
+
+:global([data-color-mode="neon"]) .button-group-button {
+    background-color: #20283d;
+    color: #f5f7ff;
+    border-color: #31516a;
+}
+
+:global([data-color-mode="neon"]) .bitmap-button {
+    background-color: #07506a;
+    color: #ffffff;
+}

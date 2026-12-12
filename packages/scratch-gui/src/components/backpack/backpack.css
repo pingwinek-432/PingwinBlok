@@ -108,3 +108,24 @@
     margin: 0.5rem;
     cursor: pointer;
 }
+
+
+:global([data-color-mode="dark"]) .backpack-header {
+    background: #252b3b;
+    color: #edf1ff;
+    border-color: #41495d;
+}
+
+:global([data-color-mode="dark"]) .backpack-list {
+    border-color: #41495d;
+}
+
+:global([data-color-mode="neon"]) .backpack-header {
+    background: #171c2d;
+    color: #f5f7ff;
+    border-color: #31516a;
+}
+
+:global([data-color-mode="neon"]) .backpack-list {
+    border-color: #31516a;
+}

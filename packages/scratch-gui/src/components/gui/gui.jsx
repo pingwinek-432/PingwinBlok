@@ -276,6 +276,7 @@ const GUIComponent = props => {
             <ModalFocusProvider>
                 <Box
                     className={styles.pageWrapper}
+                    data-color-mode={colorMode}
                     dir={isRtl ? 'rtl' : 'ltr'}
                     {...componentProps}
                 >

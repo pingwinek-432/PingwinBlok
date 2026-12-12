@@ -7,7 +7,7 @@ const PREFERS_HIGH_CONTRAST_QUERY = '(prefers-contrast: more)';
 // we should continue using 'scratchtheme' as the cookie key.
 const COOKIE_KEY = 'scratchtheme';
 
-// Dark mode isn't enabled yet
+// Supported color modes are persisted in the scratchtheme cookie.
 const isValidColorMode = colorMode => [DEFAULT_MODE, DARK_MODE, NEON_MODE, HIGH_CONTRAST_MODE].includes(colorMode);
 
 const systemPreferencesColorMode = () => {

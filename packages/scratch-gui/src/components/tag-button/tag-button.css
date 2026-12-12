@@ -26,3 +26,8 @@
     */
     outline-offset: -2px;
 }
+
+.tag-button:hover {
+    filter: brightness(0.82);
+    transition: filter 120ms ease-in-out;
+}

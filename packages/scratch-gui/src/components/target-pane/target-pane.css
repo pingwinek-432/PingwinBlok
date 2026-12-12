@@ -20,3 +20,12 @@
 [dir="rtl"] .stage-selector-wrapper {
     margin-right: calc($space / 2);
 }
+
+
+:global([data-color-mode="dark"]) .target-pane {
+    color: #edf1ff;
+}
+
+:global([data-color-mode="neon"]) .target-pane {
+    color: #f5f7ff;
+}

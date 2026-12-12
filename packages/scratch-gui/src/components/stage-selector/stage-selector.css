@@ -117,3 +117,39 @@ $header-height: calc($stage-menu-height - 2px);
     90% { box-shadow: 0 0 10px #7fff1e; }
     100% { box-shadow: none; }
 }
+
+
+:global([data-color-mode="dark"]) .stage-selector,
+:global([data-color-mode="dark"]) .stage-selector .header {
+    background-color: #252b3b;
+    color: #edf1ff;
+    border-color: #41495d;
+}
+
+:global([data-color-mode="dark"]) .stage-selector .header-title,
+:global([data-color-mode="dark"]) .stage-selector .count,
+:global([data-color-mode="dark"]) .stage-selector .label {
+    color: #edf1ff;
+}
+
+:global([data-color-mode="neon"]) .stage-selector,
+:global([data-color-mode="neon"]) .stage-selector .header {
+    background-color: #171c2d;
+    color: #f5f7ff;
+    border-color: #31516a;
+}
+
+:global([data-color-mode="neon"]) .stage-selector .header-title,
+:global([data-color-mode="neon"]) .stage-selector .count,
+:global([data-color-mode="neon"]) .stage-selector .label {
+    color: #dce8ff;
+}
+
+:global([data-color-mode="neon"]) .stage-selector.is-selected {
+    border-color: #00d9ff;
+    box-shadow: 0 0 0 2px rgba(0, 217, 255, 0.25);
+}
+
+:global([data-color-mode="neon"]) .stage-selector.is-selected .header {
+    background-color: #07506a;
+}

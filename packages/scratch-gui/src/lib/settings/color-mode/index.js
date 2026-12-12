@@ -10,6 +10,7 @@ import {
     extensions as highContrastExtensions
 } from './high-contrast';
 import {blockColors as defaultColors} from './default';
+import {blockColors as neonBlockColors, extensions as neonExtensions} from './neon';
 
 import defaultIcon from './default/icon.svg';
 import highContrastIcon from './high-contrast/icon.svg';
@@ -17,6 +18,7 @@ import highContrastIcon from './high-contrast/icon.svg';
 const DEFAULT_MODE = 'default';
 const HIGH_CONTRAST_MODE = 'high-contrast';
 const DARK_MODE = 'dark';
+const NEON_MODE = 'neon';
 
 const mergeWithDefaults = colors => defaultsDeep({}, colors, defaultColors);
 
@@ -30,6 +32,11 @@ const messages = defineMessages({
         id: 'gui.theme.dark',
         defaultMessage: 'Dark',
         description: 'label for dark mode'
+    },
+    [NEON_MODE]: {
+        id: 'gui.theme.neon',
+        defaultMessage: 'Neon',
+        description: 'label for neon color mode'
     },
     [HIGH_CONTRAST_MODE]: {
         id: 'gui.theme.highContrast',
@@ -51,6 +58,12 @@ const colorModeMap = {
         colors: mergeWithDefaults(darkModeBlockColors),
         extensions: darkModeExtensions,
         label: messages[DARK_MODE]
+    },
+    [NEON_MODE]: {
+        blocksMediaFolder: 'blocks-media/default',
+        colors: mergeWithDefaults(neonBlockColors),
+        extensions: neonExtensions,
+        label: messages[NEON_MODE]
     },
     [HIGH_CONTRAST_MODE]: {
         blocksMediaFolder: 'blocks-media/high-contrast',
@@ -74,6 +87,7 @@ const getColorsForMode = colorMode => {
 export {
     DEFAULT_MODE,
     DARK_MODE,
+    NEON_MODE,
     HIGH_CONTRAST_MODE,
     defaultColors,
     getColorsForMode,
